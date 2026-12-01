@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @rudiTheBeginner
-- 👀 I’m interested in java, R and road cycling
-- 🌱 I’m currently learning java and R
-- 💞️ I’m looking to collaborate on some java or R projects for real beginners
+- 👀 I’m interested in road cycling
+- 🌱 I currently let Mistral Vibe write an web app analyzing and suggesting my cycling workouts
 - 📫 How to reach me rudithebeginner@hotmail.com
 
 <!---
